@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'SimHei', sans-serif;
+  background-color: #0F172A;
+  color: #E2E8F0;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1E293B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-bg-800 rounded-lg border border-slate-700/50 shadow-lg;
+  }
+  
+  .btn-primary {
+    @apply bg-power-blue-600 hover:bg-power-blue-700 text-white px-4 py-2 rounded transition-colors duration-200 text-sm font-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-bg-700 hover:bg-dark-bg-600 text-slate-200 px-4 py-2 rounded transition-colors duration-200 text-sm font-medium border border-slate-600;
+  }
+  
+  .input-field {
+    @apply bg-dark-bg-700 border border-slate-600 rounded px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-power-blue-500 focus:ring-1 focus:ring-power-blue-500 w-full;
+  }
+  
+  .status-tag {
+    @apply px-2 py-1 rounded text-xs font-medium;
+  }
+}
